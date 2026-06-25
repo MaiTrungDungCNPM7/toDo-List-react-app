@@ -18,7 +18,7 @@ function App() {
   // Thêm công việc vào list
   const handleAddTodo = (e) => {
     e.preventDefault(); // Chặn reload trang mặc định của form HTML
-    if (!inputText.trim()) return alert('Vui lòng nhập nội dung công việc!');
+    if (!inputText.trim()) return alert('Vui lòng nhập nội dung công việc!'); // Nếu không nhập gì vào ô input mà nhấn "Thêm" thì sẽ có thông báo
 
     const newTodo = {
       id: Date.now(), // Tạo ID độc nhất dựa trên mốc thời gian

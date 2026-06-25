@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7fafc;
+  color: #2d3748;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.todo-container {
+  background: #ffffff;
+  max-width: 450px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.todo-title {
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #1a202c;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.todo-input:focus {
+  border-color: #3182ce;
+}
+
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: #3182ce;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #2b6cb0;
+}
+
+.btn-danger {
+  background-color: #fed7d7;
+  color: #e53e3e;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.btn-danger:hover {
+  background-color: #feb2b2;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #edf2f7;
+  padding-bottom: 12px;
+}
+
+.btn-filter {
+  background: none;
+  color: #718096;
+  font-size: 14px;
+  padding: 6px 12px;
+}
+
+.btn-filter:hover {
+  color: #2d3748;
+}
+
+.btn-filter.active {
+  background-color: #ebf8ff;
+  color: #3182ce;
+}
+
+.todo-list {
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f7fafc;
+}
+
+.todo-text {
+  flex: 1;
+  cursor: pointer;
+  font-size: 16px;
+  user-select: none;
+  transition: color 0.2s;
+}
+
+.todo-text.done {
+  text-decoration: line-through; /* Chỗ này gạch ngang thẻ việc nếu "Done" */
+  color: #a0aec0; /* Bên cạnh việc gạch ngang, ta cho đổi cả màu text luôn */
+}

@@ -126,3 +126,113 @@ body {
   text-decoration: line-through; /* Chỗ này gạch ngang thẻ việc nếu "Done" */
   color: #a0aec0; /* Bên cạnh việc gạch ngang, ta cho đổi cả màu text luôn */
 }
+
+.workspace-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Post list style */
+.post-container {
+  background: #ffffff;
+  max-width: 500px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #edf2f7;
+}
+
+.user-select {
+  padding: 6px 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+.user-select:focus {
+  border-color: #3182ce;
+}
+
+/* Các trạng thái thông báo */
+.status-message {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  border-radius: 6px;
+}
+
+.status-message.loading {
+  color: #3182ce;
+  background-color: #ebf8ff;
+}
+
+.status-message.error {
+  color: #e53e3e;
+  background-color: #fed7d7;
+}
+
+/* Thông tin tác giả */
+.author-info {
+  background-color: #f7fafc;
+  padding: 12px 16px;
+  border-left: 4px solid #3182ce;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.author-info h4 {
+  color: #2d3748;
+  margin-bottom: 4px;
+}
+
+.author-info p {
+  font-size: 13px;
+  color: #718096;
+}
+
+/* Danh sách bài đăng */
+.posts-list {
+  list-style: none;
+  max-height: 400px;
+  overflow-y: auto; /* Tạo thanh cuộn nếu quá nhiều bài đăng */
+  padding-right: 8px;
+}
+
+.post-item {
+  padding: 14px 0;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.post-item:last-child {
+  border-bottom: none;
+}
+
+.post-item h5 {
+  font-size: 15px;
+  color: #1a202c;
+  margin-bottom: 6px;
+  text-transform: capitalize;
+}
+
+.post-item p {
+  font-size: 13px;
+  color: #4a5568;
+  line-height: 1.5;
+}

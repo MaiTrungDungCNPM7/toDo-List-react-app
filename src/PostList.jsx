@@ -14,7 +14,7 @@ function PostList() {
     setError(null);
 
     // Công cụ hủy request khi unmount hoặc đổi Id
-    const controller = new AbortController();
+    const controller = new AbortController(); // hàm này dùng để cancel request 
     const { signal } = controller;
 
     const fetchUserAndPosts = async () => {
@@ -26,7 +26,7 @@ function PostList() {
         ]);
 
         if (!userResponse.ok || !postsResponse.ok) {
-          throw new Error('Không thể lấy dữ liệu từ hệ thống sếp ơi!');
+          throw new Error('Không thể lấy dữ liệu từ hệ thống!');
         }
 
         const userData = await userResponse.json();

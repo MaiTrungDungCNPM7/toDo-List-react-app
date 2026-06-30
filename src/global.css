@@ -236,3 +236,8 @@ body {
   color: #4a5568;
   line-height: 1.5;
 }
+
+.todo-input::placeholder {
+  color: #a0aec0;
+  font-size: 14px;
+}
